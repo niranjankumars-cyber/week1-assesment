@@ -140,6 +140,10 @@ for department, count in department_summary["headcount"].items():
 # ==================================
 
 print("\n========== MERGE OPERATIONS ==========")
+import os
+
+print("Current folder:", os.getcwd())
+print("Files available:", os.listdir())
 
 # Load departments CSV
 departments = pd.read_csv("departments.csv")
