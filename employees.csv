@@ -1,0 +1,11 @@
+employee_id,name,department,salary,city
+101,Ravi,Sales,45000,Chennai
+102,Priya,Sales,50000,Bangalore
+103,Arun,HR,40000,Chennai
+104,Meena,HR,42000,Hyderabad
+105,Kumar,IT,60000,Chennai
+106,Divya,IT,65000,Bangalore
+107,John,IT,,Hyderabad
+108,Anu,Finance,55000,Chennai
+109,Raj,Sales,,Mumbai
+110,Ravi,Sales,45000,Chennai
