@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "name": "Arun",
+        "department": "IT",
+        "salary": 60000
+    },
+    {
+        "id": 2,
+        "name": "Ravi",
+        "department": "HR",
+        "salary": 45000
+    },
+    {
+        "id": 3,
+        "name": "Priya",
+        "department": "Finance",
+        "salary": 75000
+    },
+    {
+        "id": 4,
+        "name": "Kumar",
+        "department": "IT",
+        "salary": 52000
+    },
+    {
+        "id": 5,
+        "name": "Divya",
+        "department": "Sales",
+        "salary": 48000
+    },
+    {
+        "id": 6,
+        "name": "Anitha",
+        "department": "Finance",
+        "salary": 80000
+    },
+    {
+        "id": 7,
+        "name": "Manoj",
+        "department": "IT",
+        "salary": 55000
+    },
+    {
+        "id": 8,
+        "name": "Suresh",
+        "department": "HR",
+        "salary": 40000
+    }
+]
